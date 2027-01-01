@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T09:52:30.014333+00:00",
+  "title": "Design System: Yasar Arafat Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0022 88.6)",
+          "oklch(27% 0.0044 88.6)",
+          "oklch(38% 0.0060 88.6)",
+          "oklch(50% 0.0069 88.6)",
+          "oklch(62% 0.0068 88.6)",
+          "oklch(74% 0.0058 88.6)",
+          "oklch(85% 0.0041 88.6)",
+          "oklch(95% 0.0022 88.6)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0065 315.7)",
+          "oklch(27% 0.0135 315.7)",
+          "oklch(38% 0.0182 315.7)",
+          "oklch(50% 0.0208 315.7)",
+          "oklch(62% 0.0206 315.7)",
+          "oklch(74% 0.0175 315.7)",
+          "oklch(85% 0.0124 315.7)",
+          "oklch(95% 0.0065 315.7)"
+        ]
+      },
+      "secondary": {
+        "role": "neutral",
+        "displayName": "Secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0056 315.9)",
+          "oklch(27% 0.0115 315.9)",
+          "oklch(38% 0.0156 315.9)",
+          "oklch(50% 0.0179 315.9)",
+          "oklch(62% 0.0176 315.9)",
+          "oklch(74% 0.0150 315.9)",
+          "oklch(85% 0.0106 315.9)",
+          "oklch(95% 0.0056 315.9)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "tonalRamp": [
+          "oklch(15% 0.0027 67.7)",
+          "oklch(27% 0.0057 67.7)",
+          "oklch(38% 0.0076 67.7)",
+          "oklch(50% 0.0088 67.7)",
+          "oklch(62% 0.0087 67.7)",
+          "oklch(74% 0.0073 67.7)",
+          "oklch(85% 0.0052 67.7)",
+          "oklch(95% 0.0027 67.7)"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Tint",
+        "tonalRamp": [
+          "oklch(15% 0.0032 81.8)",
+          "oklch(27% 0.0066 81.8)",
+          "oklch(38% 0.0089 81.8)",
+          "oklch(50% 0.0102 81.8)",
+          "oklch(62% 0.0101 81.8)",
+          "oklch(74% 0.0086 81.8)",
+          "oklch(85% 0.0061 81.8)",
+          "oklch(95% 0.0032 81.8)"
+        ]
+      },
+      "tab": {
+        "role": "primary",
+        "displayName": "Tab",
+        "tonalRamp": [
+          "oklch(15% 0.0432 42.1)",
+          "oklch(27% 0.0891 42.1)",
+          "oklch(38% 0.1204 42.1)",
+          "oklch(50% 0.1381 42.1)",
+          "oklch(62% 0.1365 42.1)",
+          "oklch(74% 0.1157 42.1)",
+          "oklch(85% 0.0822 42.1)",
+          "oklch(95% 0.0432 42.1)"
+        ]
+      },
+      "plate": {
+        "role": "neutral",
+        "displayName": "Plate",
+        "tonalRamp": [
+          "oklch(15% 0.0082 308.9)",
+          "oklch(27% 0.0168 308.9)",
+          "oklch(38% 0.0228 308.9)",
+          "oklch(50% 0.0261 308.9)",
+          "oklch(62% 0.0258 308.9)",
+          "oklch(74% 0.0219 308.9)",
+          "oklch(85% 0.0155 308.9)",
+          "oklch(95% 0.0082 308.9)"
+        ]
+      },
+      "plot-text": {
+        "role": "neutral",
+        "displayName": "Plot Text",
+        "tonalRamp": [
+          "oklch(15% 0.0040 48.6)",
+          "oklch(27% 0.0082 48.6)",
+          "oklch(38% 0.0110 48.6)",
+          "oklch(50% 0.0127 48.6)",
+          "oklch(62% 0.0125 48.6)",
+          "oklch(74% 0.0106 48.6)",
+          "oklch(85% 0.0075 48.6)",
+          "oklch(95% 0.0040 48.6)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0405 37.3)",
+          "oklch(27% 0.0835 37.3)",
+          "oklch(38% 0.1128 37.3)",
+          "oklch(50% 0.1294 37.3)",
+          "oklch(62% 0.1279 37.3)",
+          "oklch(74% 0.1084 37.3)",
+          "oklch(85% 0.0770 37.3)",
+          "oklch(95% 0.0405 37.3)"
+        ]
+      },
+      "dark-paper": {
+        "role": "neutral",
+        "displayName": "Dark Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0037 307.9)",
+          "oklch(27% 0.0077 307.9)",
+          "oklch(38% 0.0104 307.9)",
+          "oklch(50% 0.0119 307.9)",
+          "oklch(62% 0.0117 307.9)",
+          "oklch(74% 0.0100 307.9)",
+          "oklch(85% 0.0071 307.9)",
+          "oklch(95% 0.0037 307.9)"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Dark Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0029 62.6)",
+          "oklch(27% 0.0059 62.6)",
+          "oklch(38% 0.0080 62.6)",
+          "oklch(50% 0.0092 62.6)",
+          "oklch(62% 0.0091 62.6)",
+          "oklch(74% 0.0077 62.6)",
+          "oklch(85% 0.0055 62.6)",
+          "oklch(95% 0.0029 62.6)"
+        ]
+      },
+      "dark-secondary": {
+        "role": "neutral",
+        "displayName": "Dark Secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0062 328.3)",
+          "oklch(27% 0.0129 328.3)",
+          "oklch(38% 0.0174 328.3)",
+          "oklch(50% 0.0199 328.3)",
+          "oklch(62% 0.0197 328.3)",
+          "oklch(74% 0.0167 328.3)",
+          "oklch(85% 0.0119 328.3)",
+          "oklch(95% 0.0062 328.3)"
+        ]
+      },
+      "dark-rule": {
+        "role": "neutral",
+        "displayName": "Dark Rule",
+        "tonalRamp": [
+          "oklch(15% 0.0055 322.4)",
+          "oklch(27% 0.0113 322.4)",
+          "oklch(38% 0.0152 322.4)",
+          "oklch(50% 0.0175 322.4)",
+          "oklch(62% 0.0173 322.4)",
+          "oklch(74% 0.0146 322.4)",
+          "oklch(85% 0.0104 322.4)",
+          "oklch(95% 0.0055 322.4)"
+        ]
+      },
+      "dark-tint": {
+        "role": "neutral",
+        "displayName": "Dark Tint",
+        "tonalRamp": [
+          "oklch(15% 0.0051 317.7)",
+          "oklch(27% 0.0106 317.7)",
+          "oklch(38% 0.0143 317.7)",
+          "oklch(50% 0.0164 317.7)",
+          "oklch(62% 0.0162 317.7)",
+          "oklch(74% 0.0137 317.7)",
+          "oklch(85% 0.0097 317.7)",
+          "oklch(95% 0.0051 317.7)"
+        ]
+      },
+      "dark-accent": {
+        "role": "primary",
+        "displayName": "Dark Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0347 45.6)",
+          "oklch(27% 0.0716 45.6)",
+          "oklch(38% 0.0967 45.6)",
+          "oklch(50% 0.1110 45.6)",
+          "oklch(62% 0.1097 45.6)",
+          "oklch(74% 0.0929 45.6)",
+          "oklch(85% 0.0661 45.6)",
+          "oklch(95% 0.0347 45.6)"
+        ]
+      },
+      "plate-rule": {
+        "role": "neutral",
+        "displayName": "Plate Rule",
+        "tonalRamp": [
+          "oklch(15% 0.0092 321.8)",
+          "oklch(27% 0.0191 321.8)",
+          "oklch(38% 0.0257 321.8)",
+          "oklch(50% 0.0295 321.8)",
+          "oklch(62% 0.0292 321.8)",
+          "oklch(74% 0.0247 321.8)",
+          "oklch(85% 0.0176 321.8)",
+          "oklch(95% 0.0092 321.8)"
+        ]
+      },
+      "sample-border": {
+        "role": "neutral",
+        "displayName": "Sample Border",
+        "tonalRamp": [
+          "oklch(15% 0.0086 321.7)",
+          "oklch(27% 0.0178 321.7)",
+          "oklch(38% 0.0240 321.7)",
+          "oklch(50% 0.0275 321.7)",
+          "oklch(62% 0.0272 321.7)",
+          "oklch(74% 0.0231 321.7)",
+          "oklch(85% 0.0164 321.7)",
+          "oklch(95% 0.0086 321.7)"
+        ]
+      },
+      "sample-active": {
+        "role": "primary",
+        "displayName": "Sample Active",
+        "tonalRamp": [
+          "oklch(15% 0.0316 48.3)",
+          "oklch(27% 0.0651 48.3)",
+          "oklch(38% 0.0879 48.3)",
+          "oklch(50% 0.1009 48.3)",
+          "oklch(62% 0.0997 48.3)",
+          "oklch(74% 0.0845 48.3)",
+          "oklch(85% 0.0601 48.3)",
+          "oklch(95% 0.0316 48.3)"
+        ]
+      },
+      "sample-ink": {
+        "role": "neutral",
+        "displayName": "Sample Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0071 323.0)",
+          "oklch(27% 0.0146 323.0)",
+          "oklch(38% 0.0197 323.0)",
+          "oklch(50% 0.0226 323.0)",
+          "oklch(62% 0.0224 323.0)",
+          "oklch(74% 0.0190 323.0)",
+          "oklch(85% 0.0135 323.0)",
+          "oklch(95% 0.0071 323.0)"
+        ]
+      },
+      "notes-ink": {
+        "role": "neutral",
+        "displayName": "Notes Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0091 344.7)",
+          "oklch(27% 0.0188 344.7)",
+          "oklch(38% 0.0253 344.7)",
+          "oklch(50% 0.0291 344.7)",
+          "oklch(62% 0.0287 344.7)",
+          "oklch(74% 0.0243 344.7)",
+          "oklch(85% 0.0173 344.7)",
+          "oklch(95% 0.0091 344.7)"
+        ]
+      },
+      "plot-speckle": {
+        "role": "neutral",
+        "displayName": "Plot Speckle",
+        "tonalRamp": [
+          "oklch(15% 0.0102 334.0)",
+          "oklch(27% 0.0211 334.0)",
+          "oklch(38% 0.0285 334.0)",
+          "oklch(50% 0.0327 334.0)",
+          "oklch(62% 0.0323 334.0)",
+          "oklch(74% 0.0274 334.0)",
+          "oklch(85% 0.0194 334.0)",
+          "oklch(95% 0.0102 334.0)"
+        ]
+      },
+      "trace": {
+        "role": "primary",
+        "displayName": "Trace",
+        "tonalRamp": [
+          "oklch(15% 0.0407 45.0)",
+          "oklch(27% 0.0840 45.0)",
+          "oklch(38% 0.1134 45.0)",
+          "oklch(50% 0.1301 45.0)",
+          "oklch(62% 0.1286 45.0)",
+          "oklch(74% 0.1090 45.0)",
+          "oklch(85% 0.0774 45.0)",
+          "oklch(95% 0.0407 45.0)"
+        ]
+      },
+      "selection": {
+        "role": "neutral",
+        "displayName": "Selection",
+        "tonalRamp": [
+          "oklch(15% 0.0293 46.6)",
+          "oklch(27% 0.0604 46.6)",
+          "oklch(38% 0.0815 46.6)",
+          "oklch(50% 0.0936 46.6)",
+          "oklch(62% 0.0924 46.6)",
+          "oklch(74% 0.0783 46.6)",
+          "oklch(85% 0.0557 46.6)",
+          "oklch(95% 0.0293 46.6)"
+        ]
+      },
+      "selection-ink": {
+        "role": "neutral",
+        "displayName": "Selection Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0081 344.0)",
+          "oklch(27% 0.0167 344.0)",
+          "oklch(38% 0.0225 344.0)",
+          "oklch(50% 0.0259 344.0)",
+          "oklch(62% 0.0255 344.0)",
+          "oklch(74% 0.0217 344.0)",
+          "oklch(85% 0.0154 344.0)",
+          "oklch(95% 0.0081 344.0)"
+        ]
+      },
+      "dark-wordmark": {
+        "role": "neutral",
+        "displayName": "Dark Wordmark",
+        "tonalRamp": [
+          "oklch(15% 0.0186 49.6)",
+          "oklch(27% 0.0384 49.6)",
+          "oklch(38% 0.0519 49.6)",
+          "oklch(50% 0.0595 49.6)",
+          "oklch(62% 0.0588 49.6)",
+          "oklch(74% 0.0499 49.6)",
+          "oklch(85% 0.0354 49.6)",
+          "oklch(95% 0.0186 49.6)"
+        ]
+      },
+      "preview-paper": {
+        "role": "neutral",
+        "displayName": "Preview Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0035 63.3)",
+          "oklch(27% 0.0071 63.3)",
+          "oklch(38% 0.0096 63.3)",
+          "oklch(50% 0.0110 63.3)",
+          "oklch(62% 0.0109 63.3)",
+          "oklch(74% 0.0092 63.3)",
+          "oklch(85% 0.0066 63.3)",
+          "oklch(95% 0.0035 63.3)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Homepage name",
+        "purpose": "Large engineering introduction with width variation."
+      },
+      "headline": {
+        "displayName": "Section heading",
+        "purpose": "Main sections."
+      },
+      "title": {
+        "displayName": "Project and role title",
+        "purpose": "Compact linked titles and employment names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Readable paragraphs and interface content."
+      },
+      "label": {
+        "displayName": "Field label",
+        "purpose": "Visible labels above form controls."
+      },
+      "mono": {
+        "displayName": "Sample identifier",
+        "purpose": "Technical identifiers on the research plot."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "reveal-plot",
+        "value": "reveal-plot .42s cubic-bezier(.16,1,.3,1) both",
+        "purpose": "Reveal the selected input-derived contour image from clip-path inset(0 85% 0 0) to inset(0), only under prefers-reduced-motion: no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "max-width: 900px"
+      },
+      {
+        "name": "stack",
+        "value": "max-width: 700px"
+      },
+      {
+        "name": "small",
+        "value": "max-width: 460px"
+      }
+    ],
+    "focus": [
+      {
+        "name": "global",
+        "value": "outline: 3px solid var(--accent); outline-offset: 4px"
+      },
+      {
+        "name": "sample",
+        "value": "outline: 2px solid white; outline-offset: 3px"
+      },
+      {
+        "name": "project-index",
+        "value": "outline: 3px solid var(--accent); outline-offset: -3px"
+      }
+    ],
+    "texture": {
+      "name": "plot-speckle",
+      "value": "radial-gradient(circle, #554351 0.7px, transparent .95px) 9px 5px/16px 16px",
+      "purpose": "Local plotting field only."
+    },
+    "assets": {
+      "wordmark": "images/yasar-arafat.svg",
+      "initial": "images/yasar-initial.svg",
+      "contours": [
+        "images/translation/cello-contours.webp",
+        "images/translation/clarinet-contours.webp"
+      ],
+      "researchSource": "images/project/cross.jpeg"
+    },
+    "sourceFiles": [
+      "css/portfolio.css",
+      "js/portfolio.js",
+      "index.html",
+      "projects.html",
+      "images/yasar-arafat.svg",
+      "images/yasar-initial.svg"
+    ],
+    "previewNotes": "Sample and project controls are native radios. Navigation, filter, and theme previews show source styling; page script supplies application behavior. Generated tonal ramps are supplementary swatch metadata, not additional implemented theme tokens."
+  },
+  "components": [
+    {
+      "name": "Ink button",
+      "kind": "button",
+      "description": "Compact ink action with peach hover.",
+      "html": "<button class=\"ds-button\" type=\"button\">Send message</button>",
+      "css": ".ds-button{font-family:var(--body,'Public Sans','Yu Gothic',Meiryo,sans-serif);line-height:1.6;display:inline-block;padding:.58rem 1rem;background:var(--ink,#261f29);color:var(--paper,#f6f4ef);border:1px solid var(--ink,#261f29);border-radius:3px;font-weight:600;cursor:pointer}.ds-button:hover{color:#261f29;background:var(--tab,#ff956b)}.ds-button:focus-visible{outline:3px solid var(--accent,#923619);outline-offset:4px}.ds-button:disabled{cursor:wait;opacity:.65}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Contact field",
+      "kind": "input",
+      "description": "Persistent label, paper fill, and direct focus treatment.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-email\">Email address</label><input id=\"ds-email\" type=\"email\" autocomplete=\"email\" required></div>",
+      "css": ".ds-field{font-family:var(--body,'Public Sans','Yu Gothic',Meiryo,sans-serif);line-height:1.6;color:var(--ink,#261f29)}.ds-field label{display:block;font-size:.85rem;margin-bottom:.38rem}.ds-field input{font-family:var(--body,'Public Sans','Yu Gothic',Meiryo,sans-serif);line-height:1.6;width:100%;padding:.55rem .7rem;color:var(--ink,#261f29);background:var(--paper,#f6f4ef);border:1px solid var(--secondary,#605963);border-radius:2px;caret-color:var(--accent,#923619)}.ds-field input:focus-visible{outline:3px solid var(--accent,#923619);outline-offset:4px}",
+      "refersTo": "field"
+    },
+    {
+      "name": "Category filter",
+      "kind": "chip",
+      "description": "Pressed category buttons; page script filters the project choices.",
+      "html": "<div class=\"ds-filters\" role=\"group\" aria-label=\"Filter projects\"><button class=\"ds-filter\" type=\"button\" aria-pressed=\"true\">All projects</button><button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Engineering</button></div>",
+      "css": ".ds-filters{display:flex;flex-wrap:wrap;gap:.4rem}.ds-filter{font-family:var(--body,'Public Sans','Yu Gothic',Meiryo,sans-serif);line-height:1.6;color:var(--ink,#261f29);background:transparent;border:1px solid var(--rule,#cfcac5);border-radius:3px;padding:.38rem .85rem;font-size:.89rem;cursor:pointer}.ds-filter[aria-pressed=true],.ds-filter:hover{border-color:var(--ink,#261f29)}.ds-filter[aria-pressed=true]{background:var(--ink,#261f29);color:var(--paper,#f6f4ef)}.ds-filter:focus-visible{outline:3px solid var(--accent,#923619);outline-offset:4px}",
+      "refersTo": "filter-button"
+    },
+    {
+      "name": "Native sample switch",
+      "kind": "custom",
+      "description": "Native radios with selected peach labels on the research plate.",
+      "html": "<fieldset class=\"ds-samples\"><legend>Choose an instrument sample</legend><label><input type=\"radio\" name=\"ds-sample\" value=\"cello\" checked><span>Cello</span></label><label><input type=\"radio\" name=\"ds-sample\" value=\"clarinet\"><span>Clarinet</span></label></fieldset>",
+      "css": ".ds-samples{font-family:var(--body,'Public Sans','Yu Gothic',Meiryo,sans-serif);line-height:1.6;display:flex;gap:.4rem;margin:0;padding:.78rem 1rem;background:var(--plate,#221b28);color:var(--plot-text,#f3e9e4);border:0}.ds-samples legend{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}.ds-samples label{display:inline-flex;position:relative;cursor:pointer}.ds-samples input{position:absolute;opacity:0;width:1px;height:1px}.ds-samples span{font-family:var(--display,Bricolage,'Yu Gothic',Meiryo,sans-serif);display:inline-flex;padding:.4rem .84rem;border:1px solid #766978;border-radius:3px;font-size:.86rem;font-weight:620;line-height:1.3}.ds-samples label:hover span{border-color:#ffb48d}.ds-samples input:checked+span{color:#251c26;background:#ffb48d;border-color:#ffb48d}.ds-samples input:focus-visible+span{outline:2px solid white;outline-offset:3px}",
+      "refersTo": "sample-option"
+    },
+    {
+      "name": "Project index",
+      "kind": "custom",
+      "description": "Radio-based project navigation with a peach selected row.",
+      "html": "<fieldset class=\"ds-index\"><legend>Choose a project</legend><label><input name=\"ds-project\" type=\"radio\" checked><span>Cross-modal translation</span></label><label><input name=\"ds-project\" type=\"radio\"><span>Helping Hands</span></label><label><input name=\"ds-project\" type=\"radio\"><span>Atlas</span></label></fieldset>",
+      "css": ".ds-index{display:grid;margin:0;padding:0;border:0;border-bottom:1px solid var(--rule,#cfcac5);color:var(--ink,#261f29)}.ds-index legend{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}.ds-index label{position:relative;cursor:pointer}.ds-index input{position:absolute;opacity:0;width:1px;height:1px}.ds-index span{font-family:var(--display,Bricolage,'Yu Gothic',Meiryo,sans-serif);display:flex;align-items:center;gap:.7rem;padding:.85rem .8rem;border-top:1px solid var(--rule,#cfcac5);font-size:1.1rem;font-weight:620;line-height:1.25}.ds-index span:before{content:\"\";width:5px;height:5px;flex:none;border-radius:50%;background:var(--rule,#cfcac5)}.ds-index label:hover span{background:var(--tint,#eae6df)}.ds-index input:checked+span{background:var(--tab,#ff956b);color:#261f29;border-color:var(--tab,#ff956b)}.ds-index input:checked+span:before{background:#261f29}.ds-index input:focus-visible+span{outline:3px solid var(--accent,#923619);outline-offset:-3px}",
+      "refersTo": "project-index-selected"
+    },
+    {
+      "name": "Main navigation",
+      "kind": "nav",
+      "description": "Plain navigation with a peach current-page underline.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"#home\" aria-current=\"page\">Home</a><a href=\"#projects\">Projects</a><a href=\"#about\">About</a><a href=\"#resume\">R?sum?</a></nav>",
+      "css": ".ds-nav{font-family:var(--body,'Public Sans','Yu Gothic',Meiryo,sans-serif);line-height:1.6;display:flex;gap:clamp(.9rem,2.2vw,2.35rem);flex-wrap:wrap;min-height:4.4rem}.ds-nav a{display:grid;place-items:center;position:relative;text-decoration:none;font-size:.91rem;color:var(--secondary,#605963)}.ds-nav a:hover,.ds-nav [aria-current]{color:var(--ink,#261f29)}.ds-nav [aria-current]:before{content:\"\";position:absolute;bottom:-.22rem;inset-inline:0;height:3px;background:var(--tab,#ff956b)}.ds-nav a:focus-visible{outline:3px solid var(--accent,#923619);outline-offset:4px}"
+    },
+    {
+      "name": "Destination link",
+      "kind": "button",
+      "description": "Compact text destination with the implemented arrow silhouette.",
+      "html": "<a class=\"ds-link\" href=\"#source\">Experiment source<svg aria-hidden=\"true\" viewBox=\"0 0 100 100\" fill=\"currentColor\"><path d=\"M9 0H100V91H80V34L14 100L0 86L66 20H9Z\"/></svg></a>",
+      "css": ".ds-link{font-family:var(--body,'Public Sans','Yu Gothic',Meiryo,sans-serif);line-height:1.6;display:inline-flex;align-items:center;gap:.6rem;font-weight:600;font-size:.88rem;text-decoration:none;color:var(--ink,#261f29)}.ds-link svg{width:.72em;height:.72em;flex:none}.ds-link:hover{color:var(--accent,#923619);text-decoration:underline}.ds-link:focus-visible{outline:3px solid var(--accent,#923619);outline-offset:4px}",
+      "refersTo": "ink-link"
+    },
+    {
+      "name": "Reading contents",
+      "kind": "nav",
+      "description": "Compact ruled navigation for r?sum? and case-study sections.",
+      "html": "<nav class=\"ds-contents\" aria-label=\"Page contents\"><a href=\"#experience\">Experience</a><a href=\"#projects\">Selected projects</a><a href=\"#education\">Education</a></nav>",
+      "css": ".ds-contents{font-family:var(--body,'Public Sans','Yu Gothic',Meiryo,sans-serif);line-height:1.6;display:flex;align-items:flex-start;flex-direction:column;padding-block:.7rem;border-block:1px solid var(--rule,#cfcac5);color:var(--ink,#261f29)}.ds-contents a{display:block;padding:.35rem 0;text-decoration:none;line-height:1.4;font-size:.87rem;color:inherit}.ds-contents a:hover{color:var(--accent,#923619);text-decoration:underline}.ds-contents a:focus-visible{outline:3px solid var(--accent,#923619);outline-offset:4px}",
+      "refersTo": "contents"
+    },
+    {
+      "name": "Theme control",
+      "kind": "button",
+      "description": "Borderless icon button; page script updates theme, label, and pressed state.",
+      "html": "<button class=\"ds-theme\" aria-label=\"Switch to dark mode\" aria-pressed=\"false\" type=\"button\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z\"/></svg></button>",
+      "css": ".ds-theme{min-height:40px;width:40px;display:grid;place-items:center;padding:.45rem;background:transparent;border:0;color:var(--ink,#261f29);cursor:pointer}.ds-theme svg{width:18px;height:18px}.ds-theme:focus-visible{outline:3px solid var(--accent,#923619);outline-offset:4px}",
+      "refersTo": "theme-toggle"
+    }
+  ],
+  "narrative": {
+    "overview": "The current portfolio puts engineering work and inspectable project results ahead of promotional language. Warm paper, plum-black type, a peach experiment sheet, and a dark plotting surface give the work a distinct physical character. Large Bricolage headings establish hierarchy; body text and controls remain compact and direct.\n\nThe identity is one hand-lettered full-name SVG wordmark, with a related initial used for the favicon. It is an asset, not a handwriting font or a pattern to repeat through headings. The signature research treatment combines an input-derived contour image with a speckled plotting field, native sample choices, and an input/reference/generated thumbnail strip. This records the implemented replacement design; it does not preserve the rejected prior palette or typography.",
+    "keyCharacteristics": [
+      "Engineer-led copy and direct links to work, source, and experience.",
+      "Warm paper and peach against a dark plum plotting surface.",
+      "One hand-lettered identity with bold variable sans-serif headings.",
+      "Native controls, ruled indexes, and measured reading columns."
+    ],
+    "rules": [
+      {
+        "name": "The Semantic Canvas Rule",
+        "body": "Shared reading surfaces use semantic custom properties; the research plate retains its own fixed palette in either theme.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single Wordmark Rule",
+        "body": "Reuse the supplied full-name asset for identity and the related initial for the favicon; set ordinary content in the display and body families.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Reading Rule",
+        "body": "Keep reading surfaces flat and use the existing rules and tonal fields to separate information.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** preserve the supplied wordmark and initial as the single identity asset family.",
+      "**Do** retain original project imagery and input-derived contour assets with honest labels.",
+      "**Do** use semantic theme colors for reading surfaces and the fixed plate palette for the viewer.",
+      "**Do** use native radios, selects, buttons, and real destination links with visible focus.",
+      "**Do** keep inner pages readable with measured columns and useful contents navigation."
+    ],
+    "donts": [
+      "**Don't** restore the rejected serif, green, or cobalt design systems.",
+      "**Don't** add shadows, large rounded cards, or pill styling to the ruled reading patterns.",
+      "**Don't** spread the research plot texture across unrelated reading surfaces.",
+      "**Don't** present static model results as live inference, audio playback, or fabricated measurements."
+    ]
+  }
+}

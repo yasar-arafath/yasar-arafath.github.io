@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" fill="none">
+  <title>Yasar Arafat</title>
+  <style>
+    svg { color: #261f29; }
+    @media (prefers-color-scheme: dark) { svg { color: #ffd2ba; } }
+  </style>
+  <g transform="rotate(-3 120 28)" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- The low return of the Y leads into the first a. -->
+    <path d="M4 17C7 9 15 5 16 10C17 16 8 31 12 33C17 37 34 13 37 7C31 20 24 38 16 46C8 54 4 48 10 43C16 38 31 36 39 25"/>
+    <path d="M51 21C45 17 36 24 36 30C36 37 46 29 51 21C48 27 46 34 50 33C54 32 58 26 62 21"/>
+    <path d="M66 19C61 17 58 22 61 26C65 31 62 35 57 34C54 33 57 30 62 31C66 32 70 29 74 24"/>
+    <path d="M85 21C79 18 71 24 71 30C71 36 80 30 85 21C82 28 81 34 85 33C89 32 94 24 96 20"/>
+    <path d="M89 30C94 25 97 18 98 18C102 17 96 23 100 23C102 23 105 20 108 19"/>
+    <!-- The crossbar sweeps out beyond the downstroke of the A. -->
+    <path d="M111 36C122 26 132 11 139 8C142 7 131 31 135 34C138 36 143 27 146 23M116 26C125 24 136 22 144 22"/>
+    <path d="M142 30C147 23 149 18 151 18C154 18 148 24 153 23L160 20"/>
+    <path d="M169 21C163 18 155 25 155 31C156 36 165 29 170 20C166 28 166 33 169 32C173 31 177 25 180 19"/>
+    <path d="M174 36C178 25 184 9 190 6C196 4 188 18 179 26C179 32 176 45 172 46C167 47 172 33 181 29L193 23"/>
+    <path d="M204 21C198 17 189 25 190 31C191 36 199 29 205 20C201 29 201 33 204 32C208 30 212 24 217 17"/>
+    <path d="M222 11C218 19 211 31 215 33C218 35 227 28 234 23M208 21C214 19 224 18 230 18"/>
+  </g>
+</svg>
